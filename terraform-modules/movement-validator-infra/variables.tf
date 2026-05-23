@@ -14,6 +14,17 @@ variable "kubernetes_version" {
   default     = "1.35"
 }
 
+variable "cluster_authentication_mode" {
+  description = "EKS cluster authentication mode. One of CONFIG_MAP (legacy, aws-auth ConfigMap only), API_AND_CONFIG_MAP (recommended; supports both AWS Access Entries and aws-auth), or API (Access Entries only). Switching is one-way: CONFIG_MAP → API_AND_CONFIG_MAP → API."
+  type        = string
+  default     = "API_AND_CONFIG_MAP"
+
+  validation {
+    condition     = contains(["CONFIG_MAP", "API_AND_CONFIG_MAP", "API"], var.cluster_authentication_mode)
+    error_message = "cluster_authentication_mode must be one of CONFIG_MAP, API_AND_CONFIG_MAP, or API."
+  }
+}
+
 variable "private_subnet_ids" {
   description = "Private subnet IDs for node group"
   type        = list(string)
