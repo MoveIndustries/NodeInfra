@@ -36,9 +36,9 @@ spec:
             - |
               set -ex
               mkdir -p /opt/data/genesis
-              curl -o /opt/data/genesis/genesis.blob https://raw.githubusercontent.com/movementlabsxyz/movement-networks/main/{{ .Values.network.name }}/genesis.blob
-              curl -o /opt/data/genesis/genesis_waypoint.txt https://raw.githubusercontent.com/movementlabsxyz/movement-networks/main/{{ .Values.network.name }}/genesis_waypoint.txt
-              curl -o /opt/data/genesis/waypoint.txt https://raw.githubusercontent.com/movementlabsxyz/movement-networks/main/{{ .Values.network.name }}/waypoint.txt
+              curl -o /opt/data/genesis/genesis.blob https://raw.githubusercontent.com/movement-network/movement-networks/main/{{ .Values.network.name }}/genesis.blob
+              curl -o /opt/data/genesis/genesis_waypoint.txt https://raw.githubusercontent.com/movement-network/movement-networks/main/{{ .Values.network.name }}/genesis_waypoint.txt
+              curl -o /opt/data/genesis/waypoint.txt https://raw.githubusercontent.com/movement-network/movement-networks/main/{{ .Values.network.name }}/waypoint.txt
           volumeMounts:
             - name: data
               mountPath: /opt/data

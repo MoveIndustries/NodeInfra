@@ -9,7 +9,7 @@ node:
 
 # Container image configuration
 image:
-  repository: ghcr.io/movementlabsxyz/aptos-node
+  repository: ghcr.io/movement-network/aptos-node
   tag: "latest"
   pullPolicy: IfNotPresent
 
@@ -24,7 +24,7 @@ dataDir: "/opt/data/aptos"
 # Genesis configuration (for validator and VFN)
 genesis:
   enabled: true  # Auto-enabled for validator/vfn, can be disabled for fullnode with S3 bootstrap
-  repository: "movementlabsxyz/movement-networks"
+  repository: "movement-network/movement-networks"
   branch: "main"
 
 # Bootstrap configuration (for fullnode with S3)

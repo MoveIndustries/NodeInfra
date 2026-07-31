@@ -272,7 +272,7 @@ def deploy_node(
 
     # Docker image configuration (defaults match values.yaml)
     docker_image_repo = env_vars.get(
-        "DOCKER_IMAGE_REPOSITORY", "ghcr.io/movementlabsxyz/aptos-node"
+        "DOCKER_IMAGE_REPOSITORY", "ghcr.io/movement-network/aptos-node"
     ).strip()
     docker_image_tag = env_vars.get("DOCKER_IMAGE_TAG", "latest").strip()
     network_name = str(env_vars.get("NETWORK_NAME", "testnet")).strip()

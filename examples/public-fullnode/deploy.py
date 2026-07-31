@@ -82,7 +82,7 @@ def build_helm_config(env_vars: dict, outputs: dict) -> dict:
 
     # Docker image configuration (defaults match values.yaml)
     docker_image_repo = env_vars.get(
-        "DOCKER_IMAGE_REPOSITORY", "ghcr.io/movementlabsxyz/aptos-node"
+        "DOCKER_IMAGE_REPOSITORY", "ghcr.io/movement-network/aptos-node"
     ).strip()
     docker_image_tag = env_vars.get("DOCKER_IMAGE_TAG", "latest").strip()
 
