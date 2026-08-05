@@ -416,7 +416,7 @@ kubectl exec -n movement-l1 fullnode-01-0 -- curl -s localhost:9102/metrics | gr
 |-----------|-------------|---------|
 | `node.type` | Node type: validator, vfn, or fullnode | `fullnode` |
 | `node.name` | Node name | `node-01` |
-| `image.repository` | Container image repository | `ghcr.io/movementlabsxyz/aptos-node` |
+| `image.repository` | Container image repository | `ghcr.io/movement-network/aptos-node` |
 | `image.tag` | Container image tag | `latest` |
 | `network.name` | Network name (testnet, mainnet, etc.) | `testnet` |
 | `storage.size` | Persistent volume size | `500Gi` |
@@ -432,4 +432,4 @@ Apache 2.0
 ## Support
 
 - Documentation: https://docs.movementlabs.xyz
-- Issues: https://github.com/movementlabsxyz/movement/issues
+- Issues: https://github.com/movement-network/movement/issues

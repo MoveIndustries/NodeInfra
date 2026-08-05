@@ -100,7 +100,7 @@ Movement validator infrastructure is currently managed across two CDKTF (TypeScr
 │  │  devnet.aptosNodes:                                │   │
 │  │    vn-01: (Validator Node)                         │   │
 │  │      nodeType: vn                                  │   │
-│  │      image: ghcr.io/movementlabsxyz/aptos-node     │   │
+│  │      image: ghcr.io/movement-network/aptos-node    │   │
 │  │      resources: 12 CPU, 24Gi memory                │   │
 │  │      storageSize: 100Gi                            │   │
 │  │                                                     │   │
@@ -766,7 +766,7 @@ Step 3: Remove Old Validators (Week 7)
 - [AWS Secrets Manager](https://docs.aws.amazon.com/secretsmanager/)
 
 #### **Movement Network**
-- [Movement Network GitHub](https://github.com/movementlabsxyz)
+- [Movement Network GitHub](https://github.com/movement-network)
 - [Movement Network Documentation](https://docs.movementnetwork.xyz)
 
 ### 10.3 Comparison with Current State
