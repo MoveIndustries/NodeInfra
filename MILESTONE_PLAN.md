@@ -843,7 +843,7 @@ validator:
   nodeType: "vn"  # validator node
 
 image:
-  repository: ghcr.io/movementlabsxyz/aptos-node
+  repository: ghcr.io/movement-network/aptos-node
   tag: "latest"
   pullPolicy: IfNotPresent
 
@@ -876,7 +876,7 @@ externalSecrets:
 
 genesis:
   # Genesis files will be downloaded from GitHub
-  repository: "movementlabsxyz/movement-networks"
+  repository: "movement-network/movement-networks"
   branch: "main"
   network: "devnet"
 
@@ -1350,7 +1350,7 @@ vfn:
   nodeType: "vfn"  # validator full node
 
 image:
-  repository: ghcr.io/movementlabsxyz/aptos-node
+  repository: ghcr.io/movement-network/aptos-node
   tag: "latest"
   pullPolicy: IfNotPresent
 
@@ -1507,7 +1507,7 @@ fullnode:
   nodeType: "fn"  # full node
 
 image:
-  repository: ghcr.io/movementlabsxyz/aptos-node
+  repository: ghcr.io/movement-network/aptos-node
   tag: "latest"
 
 network:
